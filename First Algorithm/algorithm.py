@@ -1,0 +1,6 @@
+print("How to make a Sandwich twin")
+print("Step 1: Get bread bud")
+print("Step 2: Get jelly bud")
+print("Step 3: Get spread itttt")
+print("Step 4: EAT itttt")
+print("Step 5: gO TO GYM")
